@@ -1,0 +1,2 @@
+# E-commerce-Customer-Segmentation-and-Value-Prediction
+E-commerce customer dataset to drive data-driven marketing decisions. I leveraged RFM analysis and K-Means clustering to perform customer segmentation, identifying four key groups, including a 'Champion' segment responsible for 45% of revenue. Additionally, I built a Random Forest classification model to predict Customer Lifetime Value (CLV),
